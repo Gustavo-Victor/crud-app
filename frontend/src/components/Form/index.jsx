@@ -45,7 +45,7 @@ export default function Form({ onEdit, setOnEdit, getUsers }) {
       try {
         const result = await userInstance.post(`/`, { ...userObj });
         console.log(result);
-        toast.success(result.message);
+        toast.success(result.data.message);
       } catch (error) {
         console.log(error);
         toast.error(error.message);
