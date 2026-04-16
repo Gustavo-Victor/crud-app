@@ -13,7 +13,12 @@ A simple CRUD application built with React, Node.js, and Supabase.
 ## Features
 
 - Create, read, update, and delete user records
-- RESTful API
+- RESTful API 
+
+## Links 
+
+- [**Backend API**](https://crud-app-09ws.onrender.com/api/users/)
+- [**Frontend App**](https://crud-app-six-ruddy.vercel.app/) 
 
 ## Installation
 

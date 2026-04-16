@@ -58,7 +58,7 @@ export async function createUser(req, res) {
   try {
     const result = await db.query(sql, [firstname, lastname, email, birthdate]);
     console.log(result.rows[0]);
-    res.status(201).json({ message: "User created successfully" });
+    res.status(201).json({ message: "User created successfully", data: result.rows[0] });
   } catch (error) {
     console.log(error);
     res.status(500).json({ message: "Error creating user" });
